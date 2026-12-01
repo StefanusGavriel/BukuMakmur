@@ -4,7 +4,7 @@ $host     = getenv('DB_HOST') ?: 'localhost';
 $port     = getenv('DB_PORT') ?: '5432';
 $dbname   = getenv('DB_NAME') ?: 'Toko_Makmur_Klender';
 $user     = getenv('DB_USER') ?: 'postgres';
-$password = getenv('DB_PASS') ?: 'DB_PASS';
+$password = getenv('DB_PASS') ?: 'Ben10alien1234';
 
 $conn = pg_connect("host=$host port=$port dbname=$dbname user=$user password=$password");
 if (!$conn) {
