@@ -35,10 +35,12 @@ $menu = [
 <div class="app">
 <aside class="side">
   <a class="brand" href="<?= $base ?>index.php" aria-label="Toko Makmur Klender, ke dashboard">
-    <span class="mini" aria-hidden="true">TM</span>
+  <img class="logo" src="<?= $base ?>assets/logo.png" alt="" width="44" height="44">
+  <span class="brand-text">
     <strong>Toko Makmur Klender</strong>
-    <span class="addr" title="Jl. Buaran Raya No.101, RT.6/RW.14, Klender, Kec. Duren Sawit, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13440">Jl. Buaran Raya No. 101, Klender, Jakarta Timur</span>
-  </a>
+    <span class="addr" title="...">Jl. Buaran Raya No. 101, Klender, Jakarta Timur</span>
+  </span>
+</a>
   <nav class="menu" id="menu-utama" aria-label="Menu utama">
     <?php foreach ($menu as $key => [$href, $label, $ic]): ?>
       <a href="<?= $base . $href ?>"<?= $key === $sec ? ' aria-current="page"' : '' ?> title="<?= $label ?>" aria-label="<?= $label ?>"><?= icon($ic) ?><span class="label"><?= $label ?></span></a>

@@ -86,7 +86,7 @@ include __DIR__ . '/layout/header.php';
       <tr>
         <td><?= h($r['nama_barang']) ?></td>
         <td><?= tgl($r['tgl_kedaluwarsa']) ?>
-          <span class="badge <?= $sisa <= 30 ? 'warn' : 'ok' ?>"><?= $sisa < 0 ? 'Sudah lewat' : $sisa . ' hari lagi' ?></span></td>
+          <span class="badge <?= $sisa <= 30 ? 'warn' : 'ok' ?>"><?= $sisa < 0 ? 'Lewat ' . abs($sisa) . ' hari' : ($sisa === 0 ? 'Hari ini' : $sisa . ' hari lagi') ?></span></td>
         <td class="num"><?= h($r['stok_tersedia']) ?></td>
       </tr>
     <?php endforeach; ?>

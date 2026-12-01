@@ -11,8 +11,6 @@ $pilihPemasok = $_POST['id_pemasok'] ?? ($_GET['pemasok'] ?? '');
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $idPemasok = (int)($_POST['id_pemasok'] ?? 0);
     $idKaryawan = (int)($_POST['id_karyawan'] ?? 0);
-
-    // Gabungkan baris barang yang sama: jumlah dijumlah, harga memakai baris terakhir
     $items = [];
     foreach (($_POST['id_barang'] ?? []) as $i => $idb) {
         $idb = (int)$idb; $jml = (int)($_POST['jumlah'][$i] ?? 0);

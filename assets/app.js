@@ -1,10 +1,10 @@
-// Tautan/tombol dengan data-confirm meminta konfirmasi sebelum dijalankan.
+// tombol untuk konfirmasi sebelum dijalankan.
 document.addEventListener('click', function (e) {
   var el = e.target.closest('[data-confirm]');
   if (el && !window.confirm(el.getAttribute('data-confirm'))) e.preventDefault();
 });
 
-// Kecilkan / perbesar sidebar, pilihan disimpan di browser.
+// Kecilkan atau perbesar sidebar,
 (function () {
   var root = document.documentElement;
   var btn = document.getElementById('side-toggle');
@@ -25,7 +25,6 @@ document.addEventListener('click', function (e) {
   });
 })();
 
-// Tombol pilihan (segmented): satu aktif; menampilkan panel yang cocok dan memberi tahu skrip lain.
 document.addEventListener('click', function (e) {
   var b = e.target.closest('.seg button[data-panel]');
   if (!b) return;

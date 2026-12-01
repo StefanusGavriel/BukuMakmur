@@ -1,4 +1,4 @@
-// Grafik garis penjualan (SVG, tanpa library). Data dari <script type="application/json" id="data-grafik">.
+// Grafik garis penjualan
 (function () {
   var holder = document.getElementById('grafik');
   var raw = document.getElementById('data-grafik');

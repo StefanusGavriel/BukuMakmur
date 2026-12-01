@@ -33,7 +33,7 @@ function tab_url($t, $q) {
     if ($q !== '') $p['q'] = $q;
     return 'index.php' . ($p ? '?' . http_build_query($p) : '');
 }
-function sisa_teks($sisa) { return $sisa < 0 ? 'Sudah kedaluwarsa' : ($sisa === 0 ? 'Kedaluwarsa hari ini' : $sisa . ' hari lagi'); }
+function sisa_teks($sisa) { return $sisa < 0 ? 'Sudah lewat ' . abs($sisa) . ' hari' : ($sisa === 0 ? 'Kedaluwarsa hari ini' : $sisa . ' hari lagi'); }
 
 $ringkas = [];
 if ($c && $c['segera'] > 0) $ringkas[] = $c['segera'] . ' produk hampir atau sudah kedaluwarsa';

@@ -1,10 +1,10 @@
 <?php
-// Konfigurasi koneksi PostgreSQL (bisa di-override lewat environment variable)
+date_default_timezone_set('Asia/Jakarta');
 $host     = getenv('DB_HOST') ?: 'localhost';
 $port     = getenv('DB_PORT') ?: '5432';
 $dbname   = getenv('DB_NAME') ?: 'Toko_Makmur_Klender';
 $user     = getenv('DB_USER') ?: 'postgres';
-$password = getenv('DB_PASS') ?: 'Ben10alien1234';
+$password = getenv('DB_PASS') ?: 'DB_PASS';
 
 $conn = pg_connect("host=$host port=$port dbname=$dbname user=$user password=$password");
 if (!$conn) {

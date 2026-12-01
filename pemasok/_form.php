@@ -1,5 +1,4 @@
 <?php
-// Form bersama: $d, $errors
 ?>
 <form class="card" method="post">
   <?php foreach ($errors as $e): ?><div class="alert error" role="alert"><?= h($e) ?></div><?php endforeach; ?>

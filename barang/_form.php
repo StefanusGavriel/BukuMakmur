@@ -1,5 +1,4 @@
 <?php
-// Form bersama untuk create & edit barang. Variabel: $d (data), $mode ('create'|'edit'), $errors
 $tipe = $d['tipe'] ?? 'bahan_kue';
 ?>
 <form class="card" method="post" onsubmit="return cekForm()">

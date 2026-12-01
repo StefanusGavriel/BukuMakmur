@@ -13,8 +13,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $idKaryawan = (int)($_POST['id_karyawan'] ?? 0);
     $status = $_POST['status_pesanan'] ?? 'Selesai';
     if (!in_array($status, $STATUS, true)) $status = 'Selesai';
-
-    // Gabungkan baris barang yang sama
     $items = [];
     foreach (($_POST['id_barang'] ?? []) as $i => $idb) {
         $idb = (int)$idb; $jml = (int)($_POST['jumlah'][$i] ?? 0);
